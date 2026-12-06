@@ -1,5 +1,10 @@
-<h1>{{title()}}</h1>
+<header>
+  <h1>Local Storage Contact List</h1>
+  <a routerLink="/add">Add Person &raquo;</a>
+</header>
 
-<app-random></app-random>
-<app-random [max]="100"></app-random>
-<app-list></app-list>
+<div class="router-outlet">
+  <router-outlet></router-outlet>
+</div>
+
+<footer>Maciej Kucharski</footer>
